@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Puzzle Mapowe</title>
+    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Puzzle Mapowe</h1>
+        
+        <div class="controls">
+            <button id="myLocationBtn">Moja lokalizacja</button>
+            <button id="downloadMapBtn">Pobierz mapę</button>
+            <div id="coordinates"></div>
+        </div>
+
+        <div id="map"></div>
+
+        <canvas id="mapCanvas" style="display: none;"></canvas>
+
+        <div class="game-area">
+            <div class="puzzle-container">
+                <h3>Puzzle do ułożenia:</h3>
+                <div id="puzzlePieces"></div>
+            </div>
+
+            <div class="board-container">
+                <h3>Plansza:</h3>
+                <div id="puzzleBoard"></div>
+            </div>
+        </div>
+    </div>
+
+    <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+    <script src="https://unpkg.com/leaflet-image@0.4.0/leaflet-image.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
+
